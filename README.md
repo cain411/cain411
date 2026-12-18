@@ -1,11 +1,17 @@
 ## I'm Caio!
-### Data Analyst and Research Assistant in the [Dalmolin Systems Biology Group](https://dalmolingroup.imd.ufrn.br/team/) | ***Bioinformatics***
+
+🧬 | Biomedical Scientist (UnP) <br>
+💻 | Research assistant (UFRN/[Dalmolin Systems Biology Group](https://dalmolingroup.imd.ufrn.br/)) <br>
+📊 | Data Analyst 
 
 I’m currently working on **Metagenome** and **Transcriptome** analysis, focusing on bacteria, AMR and toxicity studies
 
+
+---
+
 Always committed to working at the intersection of *science* and *technology*!
 
-- Currently more focused on:
+- Tools & Tech:
 <div style="display=inline">
   <img width="50" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
   <img width="50" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" />
